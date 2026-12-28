@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tests/screenshots/
+tests/debug.cjs
+tests/debug.png
+.DS_Store
+*.log
