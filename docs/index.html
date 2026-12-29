@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#081a19" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <meta name="description" content="一步一山河：重走长征路。三处今日实景、六道史料问答、三次实景互动，手机点开即玩。" />
+  <meta name="description" content="一步一山河：重走长征路。三幕 3D 建模场景、六道史料问答、三次场景互动，手机点开即玩。" />
   <title>一步一山河 · 重走长征路</title>
-  <script type="module" crossorigin src="./assets/index-D4v5vdhT.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-DflImEs1.css">
+  <script type="module" crossorigin src="./assets/index-CpcDV2AP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-BDqxfNuB.css">
 </head>
 <body>
   <div id="app" class="app">
@@ -22,16 +22,16 @@
           <header class="cover-head">
             <p class="head-star">✦ &nbsp; ONE STEP, A LANDSCAPE OF TIME &nbsp; ✦</p>
             <h1 class="brand">一步一山河</h1>
-            <p class="brand-sub">重走长征路 · 实景剧情互动</p>
+            <p class="brand-sub">重走长征路 · 3D 场景互动</p>
             <div class="gold-rule" aria-hidden="true"><span></span></div>
-            <p class="cover-lead">三处今日实景 · 六道史料问答 · 三次亲手互动</p>
+            <p class="cover-lead">三幕 3D 建模场景 · 六道史料问答 · 三次亲手互动</p>
           </header>
 
           <div class="act-cards" id="actCards"></div>
 
           <div class="feature-list" id="featureList"></div>
 
-          <p class="cover-disclaimer">实景照片为当代拍摄，非历史影像；剧情对话为情景演绎，史料与摄影来源见游戏内说明。</p>
+          <p class="cover-disclaimer">主场景为 3D 建模渲染与情景演绎，非历史影像；今日实景照片、史料与摄影来源见游戏内说明。</p>
         </div>
 
         <footer class="cover-launch">
@@ -77,7 +77,7 @@
             <div class="scene-scan" id="sceneScan" aria-hidden="true"></div>
           </div>
           <div class="stage-top">
-            <span class="photo-tag">今日实景照片</span>
+            <button class="photo-tag mode-tag" id="modeToggle" type="button" aria-pressed="false" aria-label="切换 3D 场景与今日实景">3D 场景 ⇄ 实景</button>
             <span class="place-tag" id="placeTag"></span>
           </div>
           <div class="scene-title" id="sceneTitle" aria-hidden="true">
