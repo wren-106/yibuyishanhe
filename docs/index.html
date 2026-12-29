@@ -7,8 +7,8 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta name="description" content="一步一山河：重走长征路。三幕 3D 建模场景、六道史料问答、三次场景互动，手机点开即玩。" />
   <title>一步一山河 · 重走长征路</title>
-  <script type="module" crossorigin src="./assets/index-CpcDV2AP.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-BDqxfNuB.css">
+  <script type="module" crossorigin src="./assets/index-jiWSGvuf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-7-dV-SV0.css">
 </head>
 <body>
   <div id="app" class="app">
@@ -66,6 +66,13 @@
                 <path id="muteSlash" d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" style="display:none"/>
               </svg>
             </button>
+            <button class="icon-btn vibe" id="vibeBtn" type="button" aria-label="关闭震动" aria-pressed="false">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <rect x="8" y="3" width="8" height="18" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path id="vibeWave" d="M4.5 9.5v5M2 11.5v1M18 7.5c1.2 1.4 1.2 3.6 0 5M20.5 6c1.9 2.3 1.9 5.8 0 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                <path id="vibeSlash" d="M3.5 3.5l17 17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="display:none"/>
+              </svg>
+            </button>
           </div>
         </header>
 
@@ -86,6 +93,9 @@
           </div>
           <div class="stage-caption" id="stageCaption"></div>
           <div class="hotspots" id="hotspots"></div>
+          <div class="characters" id="characters" aria-hidden="true"></div>
+          <div class="relics" id="relics"></div>
+          <div class="fade-veil" id="fadeVeil" aria-hidden="true"></div>
           <div class="planks" id="planks" aria-hidden="true"></div>
           <div class="footprints" id="footprints" aria-hidden="true"></div>
           <div class="ripples" id="ripples" aria-hidden="true"></div>
@@ -107,6 +117,12 @@
           </div>
           <div class="panel-body" id="panelBody" aria-live="polite"></div>
         </section>
+
+        <div class="act-transition" id="actTransition" aria-hidden="true">
+          <p class="at-period" id="atPeriod"></p>
+          <h2 class="at-title" id="atTitle"></h2>
+          <p class="at-place" id="atPlace"></p>
+        </div>
       </section>
 
       <!-- 结束与分享 -->
@@ -124,6 +140,10 @@
           <button type="button" id="shareBtn">分享</button>
           <button type="button" id="againBtn">再走一次</button>
         </div>
+        <div class="reading" id="reading">
+          <p class="reading-title">延伸阅读 · 史料原文</p>
+          <ul id="readingList"></ul>
+        </div>
         <p class="share-note" id="shareNote"></p>
       </section>
 
@@ -139,8 +159,21 @@
         </div>
       </div>
 
+      <div class="intro" id="intro" aria-hidden="true">
+        <div class="intro-fade" aria-hidden="true"></div>
+        <div class="intro-copy">
+          <p class="intro-line" id="introLine1"></p>
+          <p class="intro-line accent" id="introLine2"></p>
+          <p class="intro-sub" id="introSub"></p>
+        </div>
+        <button class="intro-skip" id="introSkip" type="button">点击跳过 →</button>
+      </div>
       <div class="toast" id="toast" role="status"></div>
-      <div class="loading" id="loading"><span>正在铺开山河…</span></div>
+      <div class="loading" id="loading">
+        <span class="load-text" id="loadText">正在铺开山河…</span>
+        <div class="load-bar"><span class="load-fill" id="loadFill"></span></div>
+        <span class="load-pct" id="loadPct">0%</span>
+      </div>
     </main>
   </div>
 </body>
