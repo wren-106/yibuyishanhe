@@ -7,8 +7,8 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <meta name="description" content="一步一山河：重走长征路。三幕 3D 建模场景、六道史料问答、三次场景互动，手机点开即玩。" />
   <title>一步一山河 · 重走长征路</title>
-  <script type="module" crossorigin src="./assets/index-jiWSGvuf.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/style-7-dV-SV0.css">
+  <script type="module" crossorigin src="./assets/index-BadqnO49.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-BVGxiqjZ.css">
 </head>
 <body>
   <div id="app" class="app">
@@ -22,16 +22,16 @@
           <header class="cover-head">
             <p class="head-star">✦ &nbsp; ONE STEP, A LANDSCAPE OF TIME &nbsp; ✦</p>
             <h1 class="brand">一步一山河</h1>
-            <p class="brand-sub">重走长征路 · 3D 场景互动</p>
+            <p class="brand-sub">重走长征路 · 360° 全景互动</p>
             <div class="gold-rule" aria-hidden="true"><span></span></div>
-            <p class="cover-lead">三幕 3D 建模场景 · 六道史料问答 · 三次亲手互动</p>
+            <p class="cover-lead">三幕 360° 全景场景 · 六道史料问答 · 三次全景互动</p>
           </header>
 
           <div class="act-cards" id="actCards"></div>
 
           <div class="feature-list" id="featureList"></div>
 
-          <p class="cover-disclaimer">主场景为 3D 建模渲染与情景演绎，非历史影像；今日实景照片、史料与摄影来源见游戏内说明。</p>
+          <p class="cover-disclaimer">主场景为 3D 建模渲染与情景演绎，非历史影像；互动全景为 AI 生成渲染图；今日实景照片、史料与摄影来源见游戏内说明。</p>
         </div>
 
         <footer class="cover-launch">
@@ -83,6 +83,11 @@
             <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
             <div class="scene-scan" id="sceneScan" aria-hidden="true"></div>
           </div>
+          <canvas class="pano-canvas" id="panoCanvas" aria-hidden="true"></canvas>
+          <div class="pano-vignette" aria-hidden="true"></div>
+          <div class="pano-hint" id="panoHint" aria-hidden="true"><span class="ph-icon">↔</span><span>拖动环视全景</span></div>
+          <div class="letterbox lb-top" aria-hidden="true"></div>
+          <div class="letterbox lb-bottom" aria-hidden="true"></div>
           <div class="stage-top">
             <button class="photo-tag mode-tag" id="modeToggle" type="button" aria-pressed="false" aria-label="切换 3D 场景与今日实景">3D 场景 ⇄ 实景</button>
             <span class="place-tag" id="placeTag"></span>
